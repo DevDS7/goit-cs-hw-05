@@ -1,0 +1,1 @@
+asyncio is a Python library used for writing concurrent code using the async/await syntax. It is a foundational library for asynchronous programming in Python, enabling efficient handling of I/O-bound operations within a single thread of execution. 
